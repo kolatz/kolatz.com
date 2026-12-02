@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Projects on KOLATZ</title>
+		<link>https://kolatz.com/pt/studio/projects/</link>
+		<description>Recent content in Projects on KOLATZ</description>
+		<generator>Hugo</generator>
+		<language>pt-pt</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 01 Mar 2025 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://kolatz.com/pt/studio/projects/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>From voice memo to release day</title>
+				<link>https://kolatz.com/pt/studio/projects/from-voice-memo-to-release-day/</link>
+				<pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/pt/studio/projects/from-voice-memo-to-release-day/</guid>
+				<description>&lt;p&gt;A voice memo and a deadline. We developed the demo into a real arrangement, tracked the parts in-house, edited hard, and mixed in the room it was recorded in.&lt;/p&gt;&#xA;&lt;p&gt;Mastered for streaming and vinyl in the same session. Release day landed on the date we set in the first conversation.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

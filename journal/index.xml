@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Journal on KOLATZ</title>
+		<link>https://kolatz.com/journal/</link>
+		<description>Recent content in Journal on KOLATZ</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 04 Sep 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://kolatz.com/journal/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Why we are building a record pool on-chain</title>
+				<link>https://kolatz.com/journal/why-a-record-pool-on-chain/</link>
+				<pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/journal/why-a-record-pool-on-chain/</guid>
+				<description>&lt;p&gt;The record pool is one of the oldest working institutions in DJ culture. Promoters, labels, and pool directors feed working selectors the music they need before it breaks. The model survived vinyl, CDs, and digital folders because the job never changed: get the right music into the right hands, and report back honestly.&lt;/p&gt;&#xA;&lt;p&gt;The reporting part never really worked. Charts lived in spreadsheets, plays went uncounted, and artists got paid on goodwill. Every generation of pools fixed distribution and left accounting behind.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Announcing KOLATZ Media</title>
+				<link>https://kolatz.com/journal/announcing-kolatz-media/</link>
+				<pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/journal/announcing-kolatz-media/</guid>
+				<description>&lt;p&gt;KOLATZ Media exists because music culture deserves writing that takes its time. The project starts quietly: a few long-form essays and portraits, published when they are ready, not when a calendar says so.&lt;/p&gt;&#xA;&lt;p&gt;Formats are open. Music comes first, but photography, print projects, and documents of the culture around it all have a place. Submissions will open when the catalogue deserves them.&lt;/p&gt;&#xA;&lt;p&gt;Read the &lt;a href=&#34;https://kolatz.com/media/&#34;&gt;mission&lt;/a&gt; and start a conversation if you write about music culture.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Echoes from the Room, Vol. 1 is out</title>
+				<link>https://kolatz.com/journal/echoes-vol-1-out/</link>
+				<pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/journal/echoes-vol-1-out/</guid>
+				<description>&lt;p&gt;The first release on KOLATZ Records is out. &lt;em&gt;Echoes from the Room — Vol. 1&lt;/em&gt; collects four melodic house cuts from Pedro Kolatz, mastered at KOLATZ Studio and cut for both streaming and vinyl.&lt;/p&gt;&#xA;&lt;p&gt;Listen on &lt;a href=&#34;https://soundcloud.com/kolatz&#34;&gt;SoundCloud&lt;/a&gt; or &lt;a href=&#34;https://open.spotify.com/&#34;&gt;Spotify&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Time signatures in DJ sets: why the best sets breathe</title>
+				<link>https://kolatz.com/journal/pacing-a-room/</link>
+				<pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/journal/pacing-a-room/</guid>
+				<description>&lt;p&gt;The difference between a good set and an unforgettable one is rarely the track selection alone. It is pacing — the way tension and release are distributed across hours, not minutes.&lt;/p&gt;&#xA;&lt;p&gt;A sunset set has a shape: it starts conversations, builds a shared pulse, and never peaks too early. A wedding has a different shape — the first dance must land, the parents must stay, and the last hour belongs to the couple and their friends.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Session 001 is live</title>
+				<link>https://kolatz.com/journal/session-001-live/</link>
+				<pubDate>Sat, 10 May 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/journal/session-001-live/</guid>
+				<description>&lt;p&gt;The Room opened its doors. Session 001: Pedro Kolatz, melodic house, one crowd, one take — broadcast live on Twitch and kept as a replay.&lt;/p&gt;&#xA;&lt;p&gt;The Room is a streaming series with a simple premise: a small space, a tight crowd, and the mix as it happens. No replays of hype, no festival b-roll — just the room and the music.&lt;/p&gt;&#xA;&lt;p&gt;Watch the replay on &lt;a href=&#34;https://twitch.tv/kolatz&#34;&gt;Twitch&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Designing an audio library manager that respects your files</title>
+				<link>https://kolatz.com/journal/designing-tracks/</link>
+				<pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/journal/designing-tracks/</guid>
+				<description>&lt;p&gt;An audio library manager has one job: make a large collection of music quick to search, safe to edit, and pleasant to browse. Everything else is decoration.&lt;/p&gt;&#xA;&lt;p&gt;We built Tracks local-first because a library is personal. Your files stay on your disk. Metadata edits are explicit and reversible. Playlists export in formats other tools understand, so your work is never trapped.&lt;/p&gt;&#xA;&lt;p&gt;The result is a tool that behaves like a good record shop: you know where everything is, and digging is half the fun.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Mastering for the stream and the turntable at once</title>
+				<link>https://kolatz.com/journal/mastering-destinations/</link>
+				<pubDate>Sat, 22 Mar 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/journal/mastering-destinations/</guid>
+				<description>&lt;p&gt;Every destination has its own physics. Streaming has loudness normalisation; vinyl has physics of a very literal kind. One master cannot be all things — but one session can produce all the masters you need.&lt;/p&gt;&#xA;&lt;p&gt;We cut streaming masters with headroom, vinyl pre-masters with the low end consolidated and sibilance tamed, and alternates for club systems. The record keeps its voice; each format hears it correctly.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The quiet economics of a full room</title>
+				<link>https://kolatz.com/journal/quiet-economics-full-room/</link>
+				<pubDate>Fri, 14 Feb 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/journal/quiet-economics-full-room/</guid>
+				<description>&lt;p&gt;A full room is never an accident, and it is rarely bought. Paid reach can put your event in front of people; it cannot make the event matter to them.&lt;/p&gt;&#xA;&lt;p&gt;What fills rooms: a clear idea of who the night is for, a voice in every piece of communication, a poster someone would keep, and respect for the people who came last time. Then paid media has something true to amplify.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tuning a PA for a village square</title>
+				<link>https://kolatz.com/journal/tuning-a-village-square/</link>
+				<pubDate>Thu, 05 Sep 2024 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/journal/tuning-a-village-square/</guid>
+				<description>&lt;p&gt;Open-air stages forgive nothing. There are no walls to carry the low end, and stone squares throw sibilance around like a skipping stone.&lt;/p&gt;&#xA;&lt;p&gt;Field notes from this summer&amp;rsquo;s sunset series: start conservative with the low end, delay the outriggers to the back of the crowd, and walk the square during sound check — not the stage. The mix desk hears one room; the crowd hears six.&lt;/p&gt;&#xA;&lt;p&gt;Tuning a rig for a square is not about power. It is about even coverage and warm mids, so the people at the back hear the music, not the speaker.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

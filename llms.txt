@@ -1,0 +1,61 @@
+# KOLATZ
+
+> KOLATZ is a music brand: professional audio software, publishing,  record label, recording studio, events promoter, PA sound services, DJ streaming sessions, and artist roster, owned by Pedro Kolatz.
+
+Professional audio, without friction.
+
+## KOLATZ World
+
+
+- [KOLATZ Audio](/audio/): Professional audio software for DJs, producers, and music professionals. Maker of Tracks.
+
+- [KOLATZ Events](/events/): Music event planning, production, promotion, and programming.
+
+- [KOLATZ Sound](/sound/): PA sound systems and live show mixing for bands and artists.
+
+- [KOLATZ Pool](/pool/): A digital DJ pool for working selectors, labels, and producers. Built to work with Tracks.
+
+- [KOLATZ Studio](/studio/): Recording, production, mixing, and mastering for music ready to release.
+
+- [KOLATZ Media](/media/): Music publishing and rights-aware media services for artists, labels, and rights holders.
+
+- [KOLATZ Records](/records/): An independent electronic music label for artists, releases, and a growing catalogue.
+
+- [KOLATZ Room](/room/): A live DJ show for performance, discovery, and electronic music culture.
+
+- [Pedro Kolatz](/pedro/): DJ, producer, and multi-instrumentalist. An artist in the KOLATZ ecosystem.
+
+- [Journal](/journal/): Music, technology, production, and the people behind KOLATZ.
+
+
+## Journal
+
+
+- [Announcing KOLATZ Media](https://kolatz.com/journal/announcing-kolatz-media/): <p>KOLATZ Media exists because music culture deserves writing that takes its time. The project starts quietly: a few long-form essays and portraits, …</p>
+
+- [Echoes from the Room, Vol. 1 is out](https://kolatz.com/journal/echoes-vol-1-out/): <p>The first release on KOLATZ Records is out. <em>Echoes from the Room — Vol. 1</em> collects four melodic house cuts from Pedro Kolatz, mastered at KOLATZ …</p>
+
+- [Time signatures in DJ sets: why the best sets breathe](https://kolatz.com/journal/pacing-a-room/): <p>The difference between a good set and an unforgettable one is rarely the track selection alone. It is pacing — the way tension and release are …</p>
+
+- [Session 001 is live](https://kolatz.com/journal/session-001-live/): <p>The Room opened its doors. Session 001: Pedro Kolatz, melodic house, one crowd, one take — broadcast live on Twitch and kept as a replay.</p> <p>The Room is …</p>
+
+- [Designing an audio library manager that respects your files](https://kolatz.com/journal/designing-tracks/): <p>An audio library manager has one job: make a large collection of music quick to search, safe to edit, and pleasant to browse. Everything else is …</p>
+
+- [Mastering for the stream and the turntable at once](https://kolatz.com/journal/mastering-destinations/): <p>Every destination has its own physics. Streaming has loudness normalisation; vinyl has physics of a very literal kind. One master cannot be all things …</p>
+
+- [The quiet economics of a full room](https://kolatz.com/journal/quiet-economics-full-room/): <p>A full room is never an accident, and it is rarely bought. Paid reach can put your event in front of people; it cannot make the event matter to them. …</p>
+
+- [Tuning a PA for a village square](https://kolatz.com/journal/tuning-a-village-square/): <p>Open-air stages forgive nothing. There are no walls to carry the low end, and stone squares throw sibilance around like a skipping stone.</p> <p>Field notes …</p>
+
+
+## Contact
+
+- Email: info@kolatz.com
+- Booking: https://cal.com/kolatz/discovery
+
+## Legal
+
+- [Terms of Service](/legal/terms/)
+- [Privacy Policy](/legal/privacy/)
+- [Cookie Policy](/legal/cookies/)
+- Legal entity: MINDFUL CHOICES LDA, VAT PT518141608, Rua Eduardo Conceição e Silva 44 e 48, 6100-559 Pedrógão Pequeno, Portugal

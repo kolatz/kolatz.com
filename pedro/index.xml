@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pedro Kolatz on KOLATZ</title>
+		<link>https://kolatz.com/pedro/</link>
+		<description>Recent content in Pedro Kolatz on KOLATZ</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<atom:link href="https://kolatz.com/pedro/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bio</title>
+				<link>https://kolatz.com/pedro/bio/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/pedro/bio/</guid>
+				<description>&lt;p&gt;Pedro Kolatz first played records in 1989, during a family holiday in Ibiza. Still a teenager, he spent every possible evening beside the resident DJ at the hotel disco, watching vinyl records move from hand to hand and learning why a room can change with the right next record.&lt;/p&gt;&#xA;&lt;p&gt;When the resident DJ had to leave unexpectedly, the hotel manager asked Pedro to take over. He played for the rest of the holiday. The experience turned a fascination into a direction.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Books</title>
+				<link>https://kolatz.com/pedro/books/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/pedro/books/</guid>
+				<description>&lt;p&gt;No books listed yet.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Press Kit</title>
+				<link>https://kolatz.com/pedro/press-kit/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/pedro/press-kit/</guid>
+				<description>&lt;p&gt;For editorial use, event listings, and approved promotional material, download the complete Pedro Kolatz press kit. The archive includes official logos and artist photographs.&lt;/p&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;a href=&#34;https://kolatz.com/images/legacy/pedro/pedro-kolatz-press-kit.zip&#34; class=&#34;btn-primary-ink &#34;&gt;&#xA;  Download Press Kit (ZIP) &lt;i class=&#34;fa-solid fa-arrow-right&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;p&gt;&lt;img src=&#34;https://kolatz.com/images/legacy/pedro/artist-photo.jpg&#34; alt=&#34;Official Pedro Kolatz portrait&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://kolatz.com/images/legacy/pedro/logo-black-on-white.png&#34; alt=&#34;Pedro Kolatz logo in black on white&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://kolatz.com/images/legacy/pedro/logo-white-on-black.png&#34; alt=&#34;Pedro Kolatz logo in white on black&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;For requests outside the press kit, please &lt;a href=&#34;mailto:info@kolatz.com&#34;&gt;Get in Touch&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

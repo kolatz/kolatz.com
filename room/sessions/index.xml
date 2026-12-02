@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sessions on KOLATZ</title>
+		<link>https://kolatz.com/room/sessions/</link>
+		<description>Recent content in Sessions on KOLATZ</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 12 Jul 2025 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://kolatz.com/room/sessions/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Session 002 — guest night</title>
+				<link>https://kolatz.com/room/sessions/session-002-guest-night/</link>
+				<pubDate>Sat, 12 Jul 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/room/sessions/session-002-guest-night/</guid>
+				<description>&lt;p&gt;The first guest night in the Room. Keep an eye on Twitch — line-ups for these nights are announced close to the date, as it should be.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Session 001 — Pedro Kolatz</title>
+				<link>https://kolatz.com/room/sessions/session-001-pedro-kolatz/</link>
+				<pubDate>Sat, 10 May 2025 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/room/sessions/session-001-pedro-kolatz/</guid>
+				<description>&lt;p&gt;The session that started the Room. Pedro Kolatz, one crowd, one take — melodic house with the pacing of a proper set, not a promo clip. Broadcast live on Twitch; replay available.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

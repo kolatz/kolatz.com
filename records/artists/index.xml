@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Artists on KOLATZ</title>
+		<link>https://kolatz.com/records/artists/</link>
+		<description>Recent content in Artists on KOLATZ</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<atom:link href="https://kolatz.com/records/artists/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pedro Kolatz</title>
+				<link>https://kolatz.com/records/artists/pedro-kolatz/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://kolatz.com/records/artists/pedro-kolatz/</guid>
+				<description>&lt;p&gt;Pedro Kolatz is a DJ and producer. He plays house and melodic techno with a warm, melodic hand, produces his own tracks, and plays several instruments — the guitar was first.&lt;/p&gt;&#xA;&lt;p&gt;He is the first artist signed to KOLATZ Records and a regular in the KOLATZ Room streaming sessions.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
